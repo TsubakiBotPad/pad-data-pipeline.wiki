@@ -10,4 +10,4 @@ If you want to use our images, please download them once and host your own copie
 We host assets including type, awakening, latent, and team badge icons.  We also host ingame images and icons for each monster, and animated (in both .gif and .m4v format), ultra high quality HQ images, and story mode sprites for all monsters that have them.  We also have a spritesheet of each orb skin.
 
 ## Data
-We host all the .txt files for story mode, the P&D font, a copy of our database, and a myriad of .json files full of game data that are either created by GungHo or the Tsubaki Team.
+We host all the .txt files for story mode, the P&D font, a copy of our database, and a bunch of .json files full of game data that are either created by GungHo or the Tsubaki Team.
