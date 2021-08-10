@@ -10,3 +10,6 @@ Assets we host include:
 * **Icons**: Type, awakening, latent, team badge
 * **Monster images (static)**: In-game images, icons, ultra HQ images (if applicable), story mode sprites (if applicable)
 * **Monster images (animated)**: .gif & .m4v format
+* **GungHo JSONs**: All of the classic GungHo downloadable JSONs including `download_card_data.json` and `download_skill_data.json`
+* **Custom JSONs**: Other P&D data released by The Tsubaki Team including encounter data and full monster data.
+* **Database**: A copy of the database used by Tsubaki
