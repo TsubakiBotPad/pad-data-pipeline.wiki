@@ -16,7 +16,7 @@ Assets we host include:
 
 ## Requesting additional files
 
-* If you are a community site (e.g. Ilmina) and need files hosted, we are happy to host for you! Just let us know what you need.
+* If you are a community site (e.g. Ilmina) and need files hosted, we are happy to host for you! Just let us know what you need. No need to compensate us; if your usage is making a difference in our bandwidth, we'll make a reddit post asking the community for additional pledges, which in the past has been successful. If it becomes an actual problem we'll deal with it on a case-by-case basis.
 * If you are a personal project, please [subscribe to our Patreon](https://www.patreon.com/tsubaki_bot) at at least the $5/month tier and we are also happy to help you out.
 
 Otherwise, what we're hosting is as-is with no guarantee of uptime, or constancy, or permanence. Changes may be (and have in the past been) made with zero warning or deprecation period. There is no SLA whatsoever. That said, you are welcome to use them for whatever purpose you like; however, we would still appreciate a pledge at at least the $1/month tier to help cover bandwidth for your downloads. Thanks!
