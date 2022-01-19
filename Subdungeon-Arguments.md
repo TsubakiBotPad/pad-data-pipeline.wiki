@@ -48,7 +48,7 @@ Pipe Hell: This only appears sometimes.  This takes the form of a long string of
 * **brare**: Bonus Rarities (Bitmap of buffed rarities (0b1 = 1* buff, 0b10 = 2* buffed, 0b11 = 1* and 2* buffed), HP<sup>1</sup>, ATK<sup>1</sup>, RCV<sup>1</sup>)
 * **btype**: Bonus Type (Type ID, HP<sup>1</sup>, ATK<sup>1</sup>, RCV<sup>1</sup>)
 * **bossw**: Unknown (Only used in dungeon 4794 (OPM))
-* **cmbf**: Combo orb skyfall.  Has two integers sometimes, but usually just one.
+* **cmbf**: Combo orb skyfall.  First arg is drop chance * 100, second optional arg is max combo orbs on screen.
 * **dg**: Dungeon background (?). Unknown where to match ID to image.
 * **dmsg#**: The #th dungeon message.  Unknown where these appear.
 * **smsg#**: The #th small message.  Unknown where these appear.
