@@ -34,7 +34,7 @@ Prev Floor: This only appears sometimes, but it signifies a previous dungeon tha
 
 Start Timestamp: This only appears sometimes.
 
-Unknown Value: This sometimes comes after Start Timestamp in story dungeons.  It's 6 for all story dungeons except M&S where it's 20.
+Unknown Value: This sometimes comes after Start Timestamp in story dungeons.  It's 6 for all story dungeons except Mystics & Spectres story mode where it's 20.
 
 Pipe Hell: This only appears sometimes.  This takes the form of a long string of pipe-separated sets of colon-separated key-value pairs with the exception of some keys which show up without a value.  When the value is an array, it is semicolon-separated.
 
