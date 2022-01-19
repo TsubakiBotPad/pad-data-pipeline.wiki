@@ -27,7 +27,7 @@ The line will be preceeded by `f;` to denote that this is a floor and not a dung
 
 7: Flag Set 2. I cannot decipher any of these.
 
-8+: These are the possible drops for the dungeon.  All arguments 8 and on are drops until a zero is reached which acts as a sentinal value.
+8+: These are the UI-displayed drops for the dungeon.  +10000 is added for a Rare indicator.  All arguments 8 and on are drops until a zero is reached which acts as a sentinal value.
 
 Flag: After the sentinel 0, there's another flag argument.
 
