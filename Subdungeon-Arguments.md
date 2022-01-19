@@ -98,7 +98,7 @@ Special Requirements: This is multiple values.  First a special dungeon/requirem
 * 10 - No Dupes.  args are either [0], [4], or [4, 2, 3, 4, 5] in one case (dg 3359). Unknown what the difference is.
 * 11 - Special dungeon. args are max_cost, a, b, c, and m in rogue equation
 * 13 - Required Monster. arg1 is monster ID
-* 14 - Teams of \<arg1> or less monsters
+* 14 - Teams of \<arg1> or fewer monsters
 
 
 NOTE: This data seems manually inputted?  There are plenty of typos and missing characters especially in the pipe hell.  Sometimes a pipe will be missing or they'll forget a colon.
