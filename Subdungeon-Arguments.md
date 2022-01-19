@@ -29,6 +29,9 @@ The line will be preceeded by `f;` to denote that this is a floor and not a dung
 
 8+: These are the possible drops for the dungeon.  All arguments 8 and on are drops until a zero is reached which acts as a sentinal value.
 
+Flag: After the sentinel 0, there's another flag argument.
+
+* INSERT STUFF HERE
 
 Prev Floor: This only appears sometimes, but it signifies a previous dungeon that must be completed to unlock.  It is two values, a dungeon id, and a floor index.
 
