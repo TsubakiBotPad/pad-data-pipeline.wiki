@@ -53,17 +53,17 @@ Pipe Hell: This only appears sometimes.  This takes the form of a long string of
 * **dmsg#**: The #th dungeon message.  Unknown where these appear.
 * **smsg#**: The #th small message.  Unknown where these appear.
 * **fc#**: The #th fixed card.  Somewhere between 1 and 16 args.
- * Monster ID (0 if Empty)
- * Level (default 99)
- * HP+ (default 0)
- * ATK+ (default 0)
- * RCV+ (default 0)
- * Awakening Count (default MAX)
- * Skill Level (default MAX)
- * 6 slots (probably) representing Latent awakenings (default 0,0,0,0,0,0)
- * The Awakening ID of the SA
- * NB: Sometimes, instead of latents and SAs, there's a single `99`.  It's unknown what this represents, but there are multiple examples in Odin's story mode.
- * NB: In one case, instead of latents and SAs, the next arguments are `a, 4058`.  It is unknown why, but it's in dungeon 5514 (58 Million Downloads Tournament-7x6 Board)
+    * Monster ID (0 if Empty)
+    * Level (default 99)
+    * HP+ (default 0)
+    * ATK+ (default 0)
+    * RCV+ (default 0)
+    * Awakening Count (default MAX)
+    * Skill Level (default MAX)
+    * 6 slots (probably) representing Latent awakenings (default 0,0,0,0,0,0)
+    * The Awakening ID of the SA
+    * NB: Sometimes, instead of latents and SAs, there's a single `99`.  It's unknown what this represents, but there are multiple examples in Odin's story mode.
+    * NB: In one case, instead of latents and SAs, the next arguments are `a, 4058`.  It is unknown why, but it's in dungeon 5514 (58 Million Downloads Tournament-7x6 Board)
 * **fdsn**: Fixed Drop Skin Number (forced Orbskin ID)
 * **ft**: Fixed Time (Seconds * 10)
 * **hpfix**: Fixed HP
