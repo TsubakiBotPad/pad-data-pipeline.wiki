@@ -42,9 +42,9 @@ Flag: After the sentinel 0, there's another flag argument.
 
 Prev Floor: This only appears sometimes, but it signifies a previous dungeon that must be completed to unlock.  It is two values, a dungeon id, and a floor index.
 
-S-Rank Score: An int for minimum score to get S-Rank (?)  (It's unknown where this goes in respect to the other variables, but it goes before pipe hell)
-
 Start Timestamp: This only appears sometimes.
+
+S-Rank Score: An int for minimum score to get S-Rank (?)  (It's unknown where this goes in respect to the other variables, but it goes before pipe hell)
 
 Unknown Value: This sometimes comes after Start Timestamp in story dungeons.  It's 6 for all story dungeons except Mystics & Spectres story mode where it's 20.
 
