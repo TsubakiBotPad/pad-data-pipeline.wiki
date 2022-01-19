@@ -105,7 +105,7 @@ Special Requirements: This is multiple values.  First a special dungeon/requirem
 * 0 - No Special Rule
 * 2 - Max Cost = arg1
 * 4 - Max Rarity = arg1
-* 7 - No continues.  arg1 is always 5
+* 7 - All monsters must have type arg1
 * 9 - All Attr. Required.  args are [1, 2, 3, 4, 5]. They could presumably require specific attrs, but that's unused.
 * 10 - No Dupes.  args are either [0], [4], or [4, 2, 3, 4, 5] in one case (dg 3359). Unknown what the difference is.
 * 11 - Special dungeon. args are max_cost, a, b, c, and m in rogue equation
