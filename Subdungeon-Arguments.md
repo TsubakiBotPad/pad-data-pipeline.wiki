@@ -31,9 +31,18 @@ The line will be preceeded by `f;` to denote that this is a floor and not a dung
 
 Flag: After the sentinel 0, there's another flag argument.
 
-* INSERT STUFF HERE
+* `& 1 << 0` = Will include Prev Floor.
+* `& 1 << 1` = Unused.
+* `& 1 << 2` = Will include Start Timestamp.
+* `& 1 << 3` = Will include S-Rank Score.
+* `& 1 << 4` = Will include Unknown Value (After Start Timestamp).
+* `& 1 << 5` = Special requirements will not be `0, 0`.
+* `& 1 << 6` = Will include Pipe Hell.
+* `& 1 << 7` = Will include End Timestamp.
 
 Prev Floor: This only appears sometimes, but it signifies a previous dungeon that must be completed to unlock.  It is two values, a dungeon id, and a floor index.
+
+S-Rank Score: An int for minimum score to get S-Rank (?)  (It's unknown where this goes in respect to the other variables, but it goes before pipe hell)
 
 Start Timestamp: This only appears sometimes.
 
