@@ -65,8 +65,8 @@ Pipe Hell: This only appears sometimes.  This takes the form of a long string of
     * NB: Sometimes, instead of latents and SAs, there's a single `99`.  It's unknown what this represents, but there are multiple examples in Odin's story mode.
     * NB: In one case, instead of latents and SAs, the next arguments are `a, 4058`.  It is unknown why, but it's in dungeon 5514 (58 Million Downloads Tournament-7x6 Board)
 * **fdsn**: Fixed Drop Skin Number (forced Orbskin ID)
-* **ft**: Fixed Time (Seconds * 10)
-* **hpfix**: Fixed HP
+* **ft**: Fixed Move Time (Seconds * 10)
+* **hpfix**: Fixed Player HP
 * **mm**: Probably the background monster image in story dungeons.  Story dungeons that share the same **mm** have the same background image, but dungeons that share the same background image don't necessarily share an **mm** (accidental redundancy? kirin images in suzaku's chapter have different IDs).  Numbered from 10001 up.  Unknown how to match.
 * **ndf**: No Drop Fall (No Skyfall). Takes no values.
 * **rsd76**: Point reduction with 7\*6 board. 
