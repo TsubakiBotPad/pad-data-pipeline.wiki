@@ -114,3 +114,10 @@ Special Requirements: This is multiple values.  First a special dungeon/requirem
 
 
 NOTE: This data seems manually inputted?  There are plenty of typos and missing characters especially in the pipe hell.  Sometimes a pipe will be missing or they'll forget a colon.
+
+
+Stuff that has to exist somewhere:
+* Whether drops are visible without clear
+* Background color of tab
+* Background image of tab
+* Whether it drops + points
