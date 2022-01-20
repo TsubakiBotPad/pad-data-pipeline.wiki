@@ -25,7 +25,18 @@ The line will be preceeded by `f;` to denote that this is a floor and not a dung
 
 6: Boss Music
 
-7: Flag Set 2. I cannot decipher any of these.
+7: Disables Flag
+* `& 1 << 0` = Disables Fire Orbs
+* `& 1 << 1` = Disables Water Orbs
+* `& 1 << 2` = Disables Wood Orbs
+* `& 1 << 3` = Disables Light Orbs
+* `& 1 << 4` = Disables Dark Orbs
+* `& 1 << 5` = Disables Heal Orbs
+* `& 1 << 6` = Disables Active Skills 
+* `& 1 << 7` = Disables Leader Skills
+* `& 1 << 8` = No Continues
+* `& 1 << 9` = No Rewards (Eggs, EXP, Coins, Pal Points)
+* `& 1 << 10` = Disables Awoken Skills
 
 8+: These are the UI-displayed drops for the dungeon.  +10000 is added for a Rare indicator.  All arguments 8 and on are drops until a zero is reached which acts as a sentinal value.
 
