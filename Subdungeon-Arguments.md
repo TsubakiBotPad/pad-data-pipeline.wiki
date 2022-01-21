@@ -6,18 +6,18 @@ The line will be preceded by `f;` to denote that this is a floor and not a dunge
 
 2: # of floors
 
-3: Flag Set 1
+3: Type Bitflag (Mostly unknown)
 
-* `& 1 << 0` = Unknown.  Some early normal dungeons.
-* `& 1 << 1` = Unknown.  Some very early normal dungeons.
-* `& 1 << 2` = Unknown.  Some normal dungeons.
-* `& 1 << 3` = Unknown.  Some early normal dungeons.
-* `& 1 << 4` = Unknown.  Most normal dungeons. 
-* `& 1 << 5` = Unknown.  All versions of Sunday dungeon (All days dungeon Sunday subfloors, old weekend dungeon, current Sunday dungeon), Lightless Devils' Nest, and 2 floors of Start Tower. 
-* `& 1 << 6` = Unknown.  All versions of Sunday dungeon (All days dungeon Sunday subfloors, old weekend dungeon, current Sunday dungeon), Dark-Breaking Wings, and all floors of Start Tower. 
-* `& 1 << 7` = Technical (Monsters can use skills)
-* `& 1 << 8` = Something something tournament?  Also a start tower floor.
-* `& 1 << 9` = Scorable dungeon
+* bit 0 = Unknown.  Some early normal dungeons.
+* bit 1 = Unknown.  Some very early normal dungeons.
+* bit 2 = Unknown.  Some normal dungeons.
+* bit 3 = Unknown.  Some early normal dungeons.
+* bit 4 = Unknown.  Most normal dungeons. 
+* bit 5 = Unknown.  All versions of Sunday dungeon (All days dungeon Sunday subfloors, old weekend dungeon, current Sunday dungeon), Lightless Devils' Nest, and 2 floors of Start Tower. 
+* bit 6 = Unknown.  All versions of Sunday dungeon (All days dungeon Sunday subfloors, old weekend dungeon, current Sunday dungeon), Dark-Breaking Wings, and all floors of Start Tower. 
+* bit 7 = Technical (Monsters can use skills)
+* bit 8 = Something something tournament?  Also a start tower floor.
+* bit 9 = Scorable dungeon
 
 4: Stamina Cost
 
@@ -26,17 +26,17 @@ The line will be preceded by `f;` to denote that this is a floor and not a dunge
 6: Boss Music
 
 7: "No" flags
-* `& 1 << 0` = No Fire Orbs
-* `& 1 << 1` = No Water Orbs
-* `& 1 << 2` = No Wood Orbs
-* `& 1 << 3` = No Light Orbs
-* `& 1 << 4` = No Dark Orbs
-* `& 1 << 5` = No Heal Orbs
-* `& 1 << 6` = No Active Skills 
-* `& 1 << 7` = No Leader Skills
-* `& 1 << 8` = No Continues
-* `& 1 << 9` = No Rewards (Eggs, EXP, Coins, Pal Points)
-* `& 1 << 10` = No Awoken Skills
+* bit 0 = No Fire Orbs
+* bit 1 = No Water Orbs
+* bit 2 = No Wood Orbs
+* bit 3 = No Light Orbs
+* bit 4 = No Dark Orbs
+* bit 5 = No Heal Orbs
+* bit 6 = No Active Skills 
+* bit 7 = No Leader Skills
+* bit 8 = No Continues
+* bit 9 = No Rewards (Eggs, EXP, Coins, Pal Points)
+* bit 10 = No Awoken Skills
 
 8+: These are the UI-displayed drops for the dungeon.  +10000 is added for a Rare indicator.  All arguments 8 and on are drops until a zero is reached which acts as a sentinel value.
 
