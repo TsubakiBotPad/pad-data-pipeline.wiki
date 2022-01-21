@@ -15,7 +15,7 @@ The line will be preceeded by `f;` to denote that this is a floor and not a dung
 * `& 1 << 4` = Unknown.  Most normal dungeons. 
 * `& 1 << 5` = Unknown.  All versions of Sunday dungeon (All days dungeon Sunday subfloors, old weekend dungeon, current Sunday dungeon), Lightless Devils' Nest, and 2 floors of Start Tower. 
 * `& 1 << 6` = Unknown.  All versions of Sunday dungeon (All days dungeon Sunday subfloors, old weekend dungeon, current Sunday dungeon), Dark-Breaking Wings, and all floors of Start Tower. 
-* `& 1 << 7` = Technical
+* `& 1 << 7` = Technical (Monsters can use skills)
 * `& 1 << 8` = Something something tournament?  Also a start tower floor.
 * `& 1 << 9` = Scorable dungeon
 
