@@ -88,7 +88,7 @@ The line will be preceded by `f;` to denote that this is a floor and not a dunge
     * 6 slots (probably) representing Latent awakenings (default 0,0,0,0,0,0)
     * The Awakening ID of the SA
     * NB: Sometimes, instead of latents and SAs, there's a single `99`.  It's unknown what this represents, but there are multiple examples in Odin's story mode.
-    * NB: In one case, instead of latents and SAs, the next arguments are `a, 4058`.  It is unknown why, but it's in dungeon 5514 (58 Million Downloads Tournament-7x6 Board)
+    * NB: In some cases, instead of latents and SAs, the next arguments are `a, <ID>` which means the assist will be the monster with monster id ID.
 * **fdsn**: Fixed Drop Skin Number (forced Orbskin ID)
 * **ft**: Fixed Move Time (Seconds * 10)
 * **hpfix**: Fixed Player HP
