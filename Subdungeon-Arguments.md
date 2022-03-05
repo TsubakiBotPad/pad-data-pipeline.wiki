@@ -127,6 +127,7 @@ Special Requirements: This is multiple values.  First a special dungeon/requirem
 * 11 - "Special" (Roguelike) dungeon. The five args are max_cost, a, b, c, and m in rogue equation
 * 13 - Required Monster. arg1 is monster ID
 * 14 - Teams of arg1 or fewer monsters
+* 16 - Team has arg1 or more types (e.g. Dimension of the Mystic, floor 4)
 
 
 NOTE: This data seems manually inputted?  There are plenty of typos and missing characters especially in the pipe hell.  Sometimes a pipe will be missing or they'll forget a colon.
