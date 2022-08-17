@@ -6,3 +6,9 @@ Behavior types:
     * `to_orbs`: `List[int]` (List of attributes)
     * `amount`: `int` (Maximum # of changed orbs)
 
+* `board_change`
+    * `board_shape`: `List[List[int]]` (Resulting board)
+
+* `damage`
+    * `unit`: `str`
+    
