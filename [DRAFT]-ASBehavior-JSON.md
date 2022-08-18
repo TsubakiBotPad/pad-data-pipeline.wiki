@@ -51,7 +51,84 @@ Behavior types:
 	* `details` (Details about debuff)
 
 
+Buff Details:
+
+* `shield` (DMG shield)
+	* `strength`: `float` (reduce damage taken by X%) 
+	* `attribute`: `List[int]` (reduce damage from attrs (`[]` is all))
+
+* `stat_mult` (fixed ATK multiplier)
+	* `stats`: `[float, float, float]` (HP, ATK, and RCV mults)
+	* `target`: `Target` (Cards affected)
+
+* `counterattack` (Counterattck)
+	* `mult`: `float` (ATK multiplier)
+
+* `mass_attack` (Forced Mass Attacks)
+
+* `skyfall_chance` (Increase skyfall chance)
+	* `attributes`: `List[int]` (Which attributes)
+	* `percentage`: `float` (Chance increase amount)
+
+* `orb_movement` (Increase orb movement time)
+	* `unit`: `str` (`flat` or `multiplier`)
+	* `amount`: `int` (The flat amount or multiplier)
+
+* `attribute_change` (Change team attribute)
+	* `attribute`: `int` (Attribute)
+	* `target`: `Target` (Cards affected)
+
+* `enemy_attribute_change` (Change enemy attribute)
+	* `attribute`: `int` (Attribute)
+
+* `increase_combo` (Increase combo)
+	* `additional_combos`: `int` (# of additional combos)
+
+* `void` (Void enemy buff)
+	* `damage_void`: `bool` (Voids damage void)
+	* `attribute_absorb`: `bool` (Voids attribute absorption)
+	* `damage_absorb`: `bool` (Voids damage absorption)
+
+* `increase_skyfall` (Increase effect skyfall)
+	* `percentage `: `float` (Chance increase amount)
+	* `attributes`: `List[int]` (Attributes affected. `[]` is all)
+	* `type`: `str` (`enhanced`, `locked`, or `nail`)
+
+* `disable_skills` (Disable ally skills)
+
+* `unmachable` (Orbs are unmatchable)
+	`attributes`: `List[int]` (Affected attributes)
+	
+* `autoheal` (Autoheal HP)
+	`percentage`: `float` (Percent of RCV to heal)
+	
+* `no_skyfall` (No skyfall)
+
+* `spinner` (Roulette creation)\
+	* `speed`: `float` (Changes every X seconds)
+	* `shape`: `List[List[int]]` (Shape of spinners if not random)
+	* `random_count`: `int` (Number of random spinners to place)
+
+	
+Debuff Details:
+
+* `delay` (Delay enemy)
+	* `turns`: `int` (Number of turns)
+
+* `guard_break` (Break defence)
+	* `percent`: `float` (Decrease defence by X%)
+
+* `poison` (Poison)
+	* `mult`: `float` (Poison deals X times ATK)
 
 
+Target: (ORed, but all empty means all affected)
 
-
+* `attributes`: `List[int]` (Affected attributes)
+* `types`: `List[int]` (Affected types)
+* `self`: `boolean` (Affects self)
+* `target_bitmap`: `int`
+	* `1` - self
+	* `2` - team leader
+	* `4` - friend leader
+	* `8` - all subs
