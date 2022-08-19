@@ -11,7 +11,7 @@ Behavior types:
 	* `board_shape`: `List[List[int]]` (Resulting board)
 
 
-* `damage`
+* `damage` (Deals damage)
 	* `unit`: `str`
 		* `flat` - Deals X damage
 		* `multiplier` - Deals X times card's ATK
@@ -30,7 +30,7 @@ Behavior types:
 	* `target_attribute`: `Optional[int]` (Only target this attribute of monster)
 
 
-* `recover`
+* `recover` (Recover HP or status effects)
 	* `unit`: `str`
 		* `flat` - Heals X HP
 		* `multiplier` - Heals X times card's RCV HP
@@ -41,15 +41,53 @@ Behavior types:
 	* `awoken_bind`: `int` (Recover awoken binds by X turns)
 	* `match_bind`: `int` (Recover cannot match color effect by X turns)
 
-* `buff`
+* `buff` (Add a buff for a duration)
 	* `turns`: `int` (The number of turns the buff lasts for)
 	* `buff_type`: `str` (Determines the shape of `details`)
 	* `details` (Details about buff)
 
-* `inflict_debuff`
+* `inflict_debuff` (Inflict a debuff on an enemy)
 	* `buff_type`: `str` (Determines the shape of `details`)
 	* `details` (Details about debuff)
 
+--
+
+* `free_movement` (Change the world!)
+	* `duration`: `int` (Seconds of free movement)
+
+* `orb_refresh` (Refresh all orbs)
+
+* `enhance` (Enhance orbs)
+	`attributes`: `List[int]` (Attributes to enhance)
+	
+* `suicide` (Remove a percentage of hp)
+	`hp_left` (% of HP left.  0 means go to 1 HP)
+	
+* `leader_swap` (Swap leader)
+	`position`: `int` (Position to swap leader with.  -1 = self)
+
+* `skill_charge` (Charge all ally skills)
+	`turns`: `[int, int]` (Min and max turns to charge by)
+
+* `lock` (Lock orbs)
+	* `attributes`: `List[int]` (Orb attrs that can be locked)
+	* `count`: `int` (Max # of orbs that the skill can lock)
+
+* `board_unlock` (Unlock all orbs)
+
+* `show_path` (Toragon's weird thing)
+
+* `transform` (Transform)
+	`monsters`: `List[int]` (List of possible monsters, equal probability)
+
+* `conditional` (Conditional active part)
+	`type`: `str` (`hp` for HP % or `floor` for floor #)
+	`boundaries`: `[int, int]` (The numbers the type must be between)
+	
+* `inflict_es` (Inflict an enemy skill)
+	`selector`: `int` (2 for players in `players` positions, 3 for higher ranked)
+	`players`: `List[int]` (ranks to affect if `selector` is 2)
+	`esid`: `int` (Enemy skill ID)
 
 Buff Details:
 
@@ -122,7 +160,7 @@ Debuff Details:
 	* `mult`: `float` (Poison deals X times ATK)
 
 
-Target: (ORed, but all empty means all affected)
+Target: (ORed)
 
 * `attributes`: `List[int]` (Affected attributes)
 * `types`: `List[int]` (Affected types)
