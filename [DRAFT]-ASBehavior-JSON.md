@@ -142,7 +142,7 @@ Buff Details:
 	
 * `no_skyfall` (No skyfall)
 
-* `spinner` (Roulette creation)\
+* `spinner` (Roulette creation)
 	* `speed`: `float` (Changes every X seconds)
 	* `shape`: `List[List[int]]` (Shape of spinners if not random)
 	* `random_count`: `int` (Number of random spinners to place)
