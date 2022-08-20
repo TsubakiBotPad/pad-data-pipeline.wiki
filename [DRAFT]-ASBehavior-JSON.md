@@ -78,16 +78,16 @@ Behavior types:
 * `show_path` (Toragon's weird thing)
 
 * `transform` (Transform)
-	`monsters`: `List[int]` (List of possible monsters, equal probability)
+	* `monsters`: `List[int]` (List of possible monsters, equal probability)
 
 * `conditional` (Conditional active part)
-	`type`: `str` (`hp` for HP % or `floor` for floor #)
-	`boundaries`: `[int, int]` (The numbers the type must be between)
+	* `type`: `str` (`hp` for HP % or `floor` for floor #)
+	* `boundaries`: `[int, int]` (The numbers the type must be between)
 	
 * `inflict_es` (Inflict an enemy skill)
-	`selector`: `int` (2 for players in `players` positions, 3 for higher ranked)
-	`players`: `List[int]` (ranks to affect if `selector` is 2)
-	`esid`: `int` (Enemy skill ID)
+	* `selector`: `int` (2 for players in `players` positions, 3 for higher ranked)
+	* `players`: `List[int]` (ranks to affect if `selector` is 2)
+	* `esid`: `int` (Enemy skill ID)
 
 Buff Details:
 
